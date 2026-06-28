@@ -1,0 +1,19 @@
+{
+  "name": "crdg-bot",
+  "version": "0.1.0",
+  "description": "Discord bot for CRDG (Cart Ride around a 75 KW Diesel Generator): live blimp status and Discord identity. User-installable.",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "register": "node src/deploy-commands.js",
+    "test": "node test/blimp.test.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.5"
+  }
+}
